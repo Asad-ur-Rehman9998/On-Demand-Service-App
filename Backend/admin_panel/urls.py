@@ -1,0 +1,38 @@
+from django.urls import path
+from .views import (
+    AdminActivityLogListView,
+    AdminBookingDetailView,
+    AdminBookingListView,
+    AdminContactMessageDetailView,
+    AdminContactMessageListView,
+    AdminFirebaseLoginView,
+    AdminLoginView,
+    AdminMeView,
+    AdminServiceDetailView,
+    AdminServiceListView,
+    AdminUserDetailView,
+    AdminUserListView,
+    ContactMessageCreateView,
+    DashboardStatsView,
+    LogoutActivityView,
+    PasswordChangeActivityView,
+)
+
+urlpatterns = [
+    path('admin/login/', AdminLoginView.as_view(), name='admin-login'),
+    path('admin/firebase-login/', AdminFirebaseLoginView.as_view(), name='admin-firebase-login'),
+    path('admin/me/', AdminMeView.as_view(), name='admin-me'),
+    path('admin/stats/', DashboardStatsView.as_view(), name='admin-stats'),
+    path('admin/users/', AdminUserListView.as_view(), name='admin-users'),
+    path('admin/users/<int:pk>/', AdminUserDetailView.as_view(), name='admin-user-detail'),
+    path('admin/services/', AdminServiceListView.as_view(), name='admin-services'),
+    path('admin/services/<int:pk>/', AdminServiceDetailView.as_view(), name='admin-service-detail'),
+    path('admin/bookings/', AdminBookingListView.as_view(), name='admin-bookings'),
+    path('admin/bookings/<int:pk>/', AdminBookingDetailView.as_view(), name='admin-booking-detail'),
+    path('admin/messages/', AdminContactMessageListView.as_view(), name='admin-messages'),
+    path('admin/messages/<int:pk>/', AdminContactMessageDetailView.as_view(), name='admin-message-detail'),
+    path('admin/activity-logs/', AdminActivityLogListView.as_view(), name='admin-activity-logs'),
+    path('contact/', ContactMessageCreateView.as_view(), name='contact-message'),
+    path('auth/logout/', LogoutActivityView.as_view(), name='auth-logout'),
+    path('auth/password-change/', PasswordChangeActivityView.as_view(), name='auth-password-change'),
+]

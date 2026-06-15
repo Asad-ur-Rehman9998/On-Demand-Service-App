@@ -1,0 +1,58 @@
+{
+  "users": [
+    {
+      "id": "Oy7nE6rMM5gux8oHsBWBEgqqyQ53",
+      "photoURL": "https://lh3.googleusercontent.com/a/ACg8ocJesU-jDWEapRuUi14PHM_MSxFQzsptNMT32H-I0f2-wTV2ZFTt=s96-c",
+      "username": "munkirasad",
+      "role": "customer",
+      "email": "munkirasad@gmail.com"
+    },
+    {
+      "id": "hdvPKVV0cIUR5C4dNwUbktWAByS2",
+      "photoURL": "https://lh3.googleusercontent.com/a/ACg8ocL1R35JOxGurcGBtl50epCAaK4g6me2OV6fi1Mdepq6jGTVwmRDwA=s96-c",
+      "username": "haziqahmad8000",
+      "role": "customer",
+      "email": "haziqahmad8000@gmail.com"
+    },
+    {
+      "id": "mzAqKriuebdjyzNian6SEkkgXWR2",
+      "photoURL": "https://ui-avatars.com/api/?name=a&background=random",
+      "username": "a",
+      "role": "customer",
+      "email": "a@gmail.com"
+    },
+    {
+      "id": "vn1HDJIJ4reImW8TKziS6Vg0ITt1",
+      "photoURL": "https://ui-avatars.com/api/?name=b&background=random",
+      "username": "b",
+      "role": "customer",
+      "email": "b@gmail.com"
+    }
+  ],
+  "_auth_users": [
+    {
+      "uid": "Oy7nE6rMM5gux8oHsBWBEgqqyQ53",
+      "email": "munkirasad@gmail.com",
+      "display_name": "Asad Rahman",
+      "disabled": false
+    },
+    {
+      "uid": "hdvPKVV0cIUR5C4dNwUbktWAByS2",
+      "email": "haziqahmad8000@gmail.com",
+      "display_name": "haziq Ahmad",
+      "disabled": false
+    },
+    {
+      "uid": "mzAqKriuebdjyzNian6SEkkgXWR2",
+      "email": "a@gmail.com",
+      "display_name": null,
+      "disabled": false
+    },
+    {
+      "uid": "vn1HDJIJ4reImW8TKziS6Vg0ITt1",
+      "email": "b@gmail.com",
+      "display_name": null,
+      "disabled": false
+    }
+  ]
+}
